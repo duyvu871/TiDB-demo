@@ -1,0 +1,26 @@
+{
+  "name": "crypto-analytics-tidb",
+  "version": "1.0.0",
+  "description": "Real-time Crypto Analytics — TiDB HTAP Demo",
+  "type": "module",
+  "scripts": {
+    "init-db": "tsx src/init-db.ts",
+    "ingest": "tsx src/ingest.ts",
+    "analytics": "tsx src/analytics.ts",
+    "start": "tsx src/index.ts",
+    "htap-compare": "tsx src/htap-compare.ts",
+    "studio": "prisma studio"
+  },
+  "dependencies": {
+    "@prisma/client": "^6.4.1",
+    "commander": "^12.1.0",
+    "dotenv": "^16.4.7",
+    "mysql2": "^3.12.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.13.10",
+    "prisma": "^6.4.1",
+    "tsx": "^4.19.3",
+    "typescript": "^5.7.3"
+  }
+}
